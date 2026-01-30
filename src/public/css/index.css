@@ -1,0 +1,22 @@
+.header {
+    background: #000;
+    display: flex;
+    width: 100%;
+}
+
+.header_logo{
+    color:antiquewhite;
+    font-size: 30px;
+}
+
+.header_form{
+    top: 0;
+    bottom: 0;
+    right: 0;
+    left: 0;
+    margin: auto;
+}
+.submit_button{
+    display: flex;
+    margin: 0 0 0 auto;
+}
